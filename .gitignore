@@ -1,0 +1,7 @@
+# Global
+node_modules
+/vendor
+/wpcs
+.sass-cache/
+.DS_Store
+package-lock.json
